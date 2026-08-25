@@ -1,0 +1,14 @@
+C:\Users\Isaac\Estudos\AlarmeFalso\bin\Debug\net10.0\AlarmeFalso.exe
+C:\Users\Isaac\Estudos\AlarmeFalso\bin\Debug\net10.0\AlarmeFalso.deps.json
+C:\Users\Isaac\Estudos\AlarmeFalso\bin\Debug\net10.0\AlarmeFalso.runtimeconfig.json
+C:\Users\Isaac\Estudos\AlarmeFalso\bin\Debug\net10.0\AlarmeFalso.dll
+C:\Users\Isaac\Estudos\AlarmeFalso\bin\Debug\net10.0\AlarmeFalso.pdb
+C:\Users\Isaac\Estudos\AlarmeFalso\obj\Debug\net10.0\AlarmeFalso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isaac\Estudos\AlarmeFalso\obj\Debug\net10.0\AlarmeFalso.AssemblyInfoInputs.cache
+C:\Users\Isaac\Estudos\AlarmeFalso\obj\Debug\net10.0\AlarmeFalso.AssemblyInfo.cs
+C:\Users\Isaac\Estudos\AlarmeFalso\obj\Debug\net10.0\AlarmeFalso.csproj.CoreCompileInputs.cache
+C:\Users\Isaac\Estudos\AlarmeFalso\obj\Debug\net10.0\AlarmeFalso.dll
+C:\Users\Isaac\Estudos\AlarmeFalso\obj\Debug\net10.0\refint\AlarmeFalso.dll
+C:\Users\Isaac\Estudos\AlarmeFalso\obj\Debug\net10.0\AlarmeFalso.pdb
+C:\Users\Isaac\Estudos\AlarmeFalso\obj\Debug\net10.0\AlarmeFalso.genruntimeconfig.cache
+C:\Users\Isaac\Estudos\AlarmeFalso\obj\Debug\net10.0\ref\AlarmeFalso.dll
